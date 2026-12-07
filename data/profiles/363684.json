@@ -1,0 +1,36 @@
+{
+  "opp_id": "363684",
+  "profile": {
+    "expertise_areas": [
+      "atmospheric and geospace sciences",
+      "earth surface processes",
+      "geospace physics",
+      "marine biogeochemistry",
+      "physical oceanography",
+      "solid earth geophysics"
+    ],
+    "keywords": [
+      "atmosphere",
+      "atmospheric sciences",
+      "earth sciences",
+      "earth surface processes",
+      "foundational research",
+      "geosciences",
+      "geospace sciences",
+      "multidisciplinary research",
+      "near-earth space environment",
+      "ocean sciences",
+      "solid earth",
+      "transformative research"
+    ],
+    "summary": "The solicitation supports foundational, potentially transformative research across atmospheric and geospace sciences, Earth sciences, and ocean sciences.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "db58f086748ace44",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:11:15+00:00"
+}

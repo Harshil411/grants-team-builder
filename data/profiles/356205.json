@@ -1,0 +1,33 @@
+{
+  "opp_id": "356205",
+  "profile": {
+    "expertise_areas": [
+      "brain connectomics",
+      "neural circuit tracing",
+      "non-human primate neuroanatomy"
+    ],
+    "keywords": [
+      "brain atlas",
+      "brain connectivity",
+      "brain initiative",
+      "circuit function",
+      "data integration",
+      "data pipelines",
+      "data reconstruction",
+      "mouse",
+      "neural circuits",
+      "non-human primate",
+      "scalable technologies",
+      "wiring diagrams"
+    ],
+    "summary": "The solicitation funds development of scalable technologies to generate comprehensive brain connectivity atlases across human, non-human primate, and mouse, including data pipelines for reconstruction, analysis, integration, and dissemination.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "d9663cd9ab6ba219",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:21:51+00:00"
+}

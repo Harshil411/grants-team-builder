@@ -1,0 +1,36 @@
+{
+  "opp_id": "350018",
+  "profile": {
+    "expertise_areas": [
+      "computational plasma modeling",
+      "high energy density plasmas",
+      "intense field-matter interaction",
+      "low temperature plasma physics",
+      "magnetized plasma physics",
+      "strongly coupled plasma physics"
+    ],
+    "keywords": [
+      "collective interactions",
+      "dusty plasmas",
+      "free charged particles",
+      "fusion science",
+      "high energy density plasmas",
+      "intense field-matter interaction",
+      "low temperature plasmas",
+      "magnetized plasmas",
+      "non-neutral plasmas",
+      "space physics",
+      "strongly coupled plasmas",
+      "ultra-cold plasmas"
+    ],
+    "summary": "The Plasma Physics program funds fundamental research on the collective behavior of large ensembles of free charged particles in plasmas across laboratory, space, and astrophysical environments, with applications to fusion, accelerator, materials, and engineering science.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "0f824f4b1bbdf812",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:19:08+00:00"
+}

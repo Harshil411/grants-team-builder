@@ -1,0 +1,37 @@
+{
+  "opp_id": "359499",
+  "profile": {
+    "expertise_areas": [
+      "bioengineering",
+      "catalysis",
+      "chemical process engineering",
+      "computational chemistry",
+      "transport phenomena"
+    ],
+    "keywords": [
+      "bioengineering",
+      "chemical process",
+      "chemistry",
+      "collaborative research",
+      "engineering sciences",
+      "environmental systems",
+      "international collaboration",
+      "lead agency",
+      "physics",
+      "single review process",
+      "transport systems",
+      "us-german collaboration"
+    ],
+    "summary": "The solicitation funds collaborative US-German research in chemistry and chemical process and transport systems through a single lead-agency review to reduce barriers to international collaboration.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": [
+      "Team must include US and German researchers"
+    ]
+  },
+  "source": "llm",
+  "text_hash": "44deeb1975a35d47",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:06:40+00:00"
+}

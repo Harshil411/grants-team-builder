@@ -1,0 +1,36 @@
+{
+  "opp_id": "359123",
+  "profile": {
+    "expertise_areas": [
+      "community engagement evaluation",
+      "community-based participatory research",
+      "health data coordination",
+      "health informatics infrastructure",
+      "oral health disparities",
+      "research methodology and analytics"
+    ],
+    "keywords": [
+      "adapt consortium",
+      "analytics",
+      "ceacr",
+      "community engagement",
+      "community engagement evaluation",
+      "community-based participatory research",
+      "data coordination",
+      "data planning",
+      "operational support",
+      "oral health",
+      "research methodology",
+      "technical assistance"
+    ],
+    "summary": "The solicitation funds a Community Engagement Evaluation and Data Coordination hub to support a CBPR consortium in data planning and analytics, community engagement evaluation, and infrastructure and operational coordination for optimizing oral health.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "8c3e9366acdebb4e",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-19T19:57:43+00:00"
+}

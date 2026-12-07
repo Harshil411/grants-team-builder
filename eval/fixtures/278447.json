@@ -1,0 +1,55 @@
+{
+ "id": "278447",
+ "opp": {
+  "id": "278447",
+  "number": "PD-16-1271",
+  "title": "Computational Mathematics",
+  "agency_code": "NSF",
+  "agency": "U.S. National Science Foundation",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2015-08-13",
+  "close_date": "2026-12-01",
+  "cfda": [
+   "47.049"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/278447"
+ },
+ "detail": {
+  "description": "Supports mathematical research in areas where computation plays a central and essential role, emphasizing analysis, development, and implementation of theoretically justified and efficient algorithms. The combination of these elements resulting in innovative computational methods is a hallmark of the program. Proposals ranging from single investigator to interdisciplinary team projects that not only create and analyze new computational mathematics techniques but also implement them to model, study, and solve important application problems are strongly encouraged, as is providing opportunities for rigorous mathematical training of junior computational mathematicians through research involvement. Conferences Proposals to the Computational Mathematics Program for conferences or workshops must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below). Principal Investigators should carefully read the solicitation to obtain important information regarding the substance of proposals for conferences, workshops, and similar activities. Unless an exception from the program is granted, to facilitate timely notification of the availability of support, the following requirements are in effect: Proposals for conferences, workshops, etc., to be held in the US must be submitted at least 6 months in advance of the conference start date; Proposals to support group travel to meetings outside the US must be submitted at least 8 months in advance of the meeting start date; Proposals for conferences, workshops, etc., whose budget request exceeds $50,000 must be submitted during the annual Computational Mathematics Program submission window. Conference proposals to the Computational Mathematics Program whose submission dates do not conform with the requirements described above will be returned without review.",
+  "award_ceiling": 1200000,
+  "award_floor": null,
+  "estimated_funding": 18000000,
+  "amount": 1200000,
+  "amount_source": "award ceiling",
+  "num_awards": null,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "G",
+    "label": "Grant"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "ST",
+    "label": "Science and Technology and other Research and Development"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "99",
+    "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+   }
+  ],
+  "eligibility_desc": "",
+  "vt_eligible": true,
+  "detail_close_date": "2026-12-01",
+  "close_date_desc": "December 1-15, annually",
+  "posting_date": "2015-08-13",
+  "archive_date": "2031-12-31",
+  "fiscal_year": null,
+  "agency_link": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5390",
+  "last_updated": "Dec 12, 2025 11:00:23 PM EST"
+ }
+}

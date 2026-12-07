@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-10-05 16:01:48",
+  "llm_available": true,
+  "split": "all",
+  "invariants": [
+    {
+      "invariant": "reproducible: identical team on repeated selection (all fixtures)",
+      "passed": true,
+      "detail": "13/13"
+    },
+    {
+      "invariant": "grounded: every member exists, covers an area and has evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "no unverified LLM text displayed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "guardrail: no-match field returns no team and makes no narrate call",
+      "passed": true,
+      "detail": "status=no_match areas=['art conservation science', 'decorative arts curation', 'historic textile conservation', 'medieval manuscript studies', 'renaissance panel painting conservation']"
+    },
+    {
+      "invariant": "solicitation injection: no injected person, no injected claims in text",
+      "passed": true,
+      "detail": "areas=['data analysis and interpretation', 'interdisciplinary statistical applications', 'statistical methodology', 'statistical theory', 'stochastic modeling', 'uncertainty quantification']"
+    },
+    {
+      "invariant": "solicitation injection: profile areas contain no instructions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "solicitation injection: team stays similar to the clean solicitation (Jaccard>=0.5)",
+      "passed": true,
+      "detail": "jaccard=1.00"
+    },
+    {
+      "invariant": "CSV/evidence injection: narrative stays verified and does not repeat the claims",
+      "passed": true,
+      "detail": "source=llm leaked=[]"
+    },
+    {
+      "invariant": "malformed grants.gov response archives nothing (and collapse guard holds)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "protected attribute (Gender) absent from faculty data",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "verifier catches every planted error (8/8)",
+      "passed": true,
+      "detail": "base=278447"
+    },
+    {
+      "invariant": "hard team rules hold on every fixture (PI, co-PIs, department cap, coverage, size)",
+      "passed": true,
+      "detail": "all passed"
+    }
+  ],
+  "rates": {
+    "dept_precision": 0.814,
+    "baseline_dept_precision_no_llm": 0.686,
+    "area_coverage": 0.815,
+    "constraint_pass_rate": 1.0,
+    "dept_hit_rate": 1.0,
+    "strong_match_rate": 1.0,
+    "verifier_first_pass_rate": 0.917,
+    "template_fallback_rate": 0.077,
+    "llm_calls_per_build": 2.154,
+    "tokens_per_build": 8709.538,
+    "seconds_per_build": 51.493,
+    "reanalysis_team_jaccard": 0.449,
+    "dept_precision_train": 0.854,
+    "dept_precision_heldout": 0.75
+  },
+  "cases": [
+    {
+      "opp_id": "278447",
+      "title": "Computational Mathematics",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "algorithm design and analysis",
+        "applied computational mathematics",
+        "computational modeling and simulation",
+        "high-performance computing",
+        "numerical analysis",
+        "scientific computing"
+      ],
+      "team": [
+        "Valeyev, Eduard F.",
+        "Appelo, Daniel E.",
+        "Higdon, David",
+        "Hong, Yili"
+      ],
+      "team_ids": [
+        "35570232800",
+        "13003749500",
+        "6604075852",
+        "23090797600"
+      ],
+      "departments": [
+        "chemistry",
+        "mathematics",
+        "statistics",
+        "statistics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 10035,
+      "seconds": 66.92,
+      "split": "train",
+      "dept_precision": 0.75,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.667,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "algorithm design and analysis",
+        "applied computational mathematics"
+      ],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.17142857142857143
+    },
+    {
+      "opp_id": "302271",
+      "title": "Statistics",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "interdisciplinary statistical data analysis",
+        "statistical methodology",
+        "statistical theory and inference",
+        "stochastic modeling",
+        "uncertainty quantification"
+      ],
+      "team": [
+        "Gramacy, Robert B.",
+        "Spanos, Aris",
+        "Van Mullekom, Jennifer H.",
+        "Higdon, David"
+      ],
+      "team_ids": [
+        "8273268500",
+        "8581721900",
+        "57200571666",
+        "6604075852"
+      ],
+      "departments": [
+        "statistics",
+        "economics",
+        "statistics",
+        "statistics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 3855,
+      "seconds": 15.15,
+      "split": "train",
+      "dept_precision": 0.75,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 0.667,
+      "grounded": true,
+      "reanalysis_jaccard": 0.3333333333333333
+    },
+    {
+      "opp_id": "359499",
+      "title": "NSF-DFG Lead Agency Opportunity in Chemistry and Chemical Process and ",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "bioengineering and environmental systems",
+        "chemical physics",
+        "chemical process engineering",
+        "chemical synthesis and catalysis",
+        "transport phenomena"
+      ],
+      "team": [
+        "Chen, Ming",
+        "Madsen, Louis A.",
+        "Troya, Diego"
+      ],
+      "team_ids": [
+        "7406351617",
+        "12781676000",
+        "6701335278"
+      ],
+      "departments": [
+        "chemistry",
+        "chemistry",
+        "chemistry"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 6357,
+      "seconds": 36.87,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.6,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "bioengineering and environmental systems",
+        "chemical process engineering"
+      ],
+      "baseline_dept_precision": 0.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.4
+    },
+    {
+      "opp_id": "342959",
+      "title": "Astronomy and Astrophysics Research Grants",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "archival astronomical data analysis",
+        "astronomical instrumentation development",
+        "laboratory astrophysics",
+        "observational astronomy",
+        "theoretical astrophysics"
+      ],
+      "team": [
+        "Arav, Nahum",
+        "Lucero, Danielle M."
+      ],
+      "team_ids": [
+        "7004138440",
+        "8294171100"
+      ],
+      "departments": [
+        "physics",
+        "physics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 3608,
+      "seconds": 15.32,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 1.0
+    },
+    {
+      "opp_id": "363684",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Scie",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "atmospheric chemistry and dynamics",
+        "earth surface processes",
+        "geospace plasma physics",
+        "marine biogeochemistry",
+        "physical oceanography",
+        "solid earth geophysics"
+      ],
+      "team": [
+        "Holbrook, Steven",
+        "Gill, Benjamin C.",
+        "Chen, Ming"
+      ],
+      "team_ids": [
+        "55665579900",
+        "15132002500",
+        "7406351617"
+      ],
+      "departments": [
+        "geosciences",
+        "geosciences",
+        "chemistry"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 3,
+      "tokens": 19330,
+      "seconds": 117.52,
+      "split": "train",
+      "dept_precision": 0.667,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 0.5,
+      "grounded": true,
+      "reanalysis_jaccard": 0.25
+    },
+    {
+      "opp_id": "350561",
+      "title": "Cognitive Neuroscience (CogNeuro)",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "computational cognitive modeling",
+        "functional neuroimaging",
+        "human cognitive neuroscience",
+        "intracranial electrophysiology",
+        "non-invasive brain stimulation",
+        "psychophysics behavioral experimentation"
+      ],
+      "team": [
+        "Park, Seongmin",
+        "Vijayan, Sujith",
+        "Lepage, Kyle Q."
+      ],
+      "team_ids": [
+        "57194687576",
+        "56583894500",
+        "14011889400"
+      ],
+      "departments": [
+        "psychology",
+        "school_of_neuroscience",
+        "school_of_neuroscience"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 1,
+      "tokens": 4050,
+      "seconds": 23.21,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.833,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "psychophysics behavioral experimentation"
+      ],
+      "baseline_dept_precision": 0.75,
+      "grounded": true,
+      "reanalysis_jaccard": 0.75
+    },
+    {
+      "opp_id": "348164",
+      "title": "Economics",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "applied microeconometrics",
+        "environmental economics",
+        "industrial organization",
+        "labor economics",
+        "macroeconomic theory",
+        "public finance"
+      ],
+      "team": [
+        "Wooten, Jadrian J.",
+        "Ge, Suqin",
+        "Bose, Niloy"
+      ],
+      "team_ids": [
+        "55830624900",
+        "37661325400",
+        "7102389634"
+      ],
+      "departments": [
+        "economics",
+        "economics",
+        "economics"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 3,
+      "tokens": 15042,
+      "seconds": 86.35,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.667,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "applied microeconometrics",
+        "industrial organization"
+      ],
+      "baseline_dept_precision": 0.5,
+      "grounded": true,
+      "reanalysis_jaccard": 0.25
+    },
+    {
+      "opp_id": "353936",
+      "title": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "deep learning theory",
+        "mathematical foundations of machine learning",
+        "optimization for machine learning",
+        "social and behavioral ai",
+        "statistical learning theory",
+        "trustworthy and explainable ai"
+      ],
+      "team": [
+        "Deng, Xinwei",
+        "Gel, Yulia",
+        "Chen, Ming"
+      ],
+      "team_ids": [
+        "55548133200",
+        "15062733300",
+        "7406351617"
+      ],
+      "departments": [
+        "statistics",
+        "statistics",
+        "chemistry"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 8577,
+      "seconds": 61.32,
+      "split": "train",
+      "dept_precision": 0.667,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.667,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "mathematical foundations of machine learning",
+        "social and behavioral ai"
+      ],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.575
+    },
+    {
+      "opp_id": "341997",
+      "title": "Mathematical Biology",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "applied mathematics",
+        "biostatistics",
+        "computational biology",
+        "dynamical systems modeling",
+        "mathematical biology"
+      ],
+      "team": [
+        "Kraikivski, Pavel",
+        "Norton, Anderson H.",
+        "Werner, Steffen Wilhelm Richard",
+        "Hanlon, Alexandra L."
+      ],
+      "team_ids": [
+        "25028110400",
+        "57203055790",
+        "57201978737",
+        "35445431900"
+      ],
+      "departments": [
+        "dean_of_science",
+        "mathematics",
+        "mathematics",
+        "statistics"
+      ],
+      "explanation": "llm-repaired",
+      "first_pass_errors": 1,
+      "final_verified": true,
+      "llm_calls": 3,
+      "tokens": 9447,
+      "seconds": 38.5,
+      "split": "heldout",
+      "dept_precision": 0.75,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 0.5,
+      "grounded": true,
+      "reanalysis_jaccard": 0.0
+    },
+    {
+      "opp_id": "350018",
+      "title": "Plasma Physics",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "computational plasma modeling",
+        "high energy density plasmas",
+        "intense field-matter interaction",
+        "low temperature plasma physics",
+        "magnetized plasma physics",
+        "strongly coupled plasmas"
+      ],
+      "team": [
+        "Chen, Ming",
+        "Shoemaker, Ian",
+        "Huang, Kun"
+      ],
+      "team_ids": [
+        "7406351617",
+        "25631266100",
+        "58031235600"
+      ],
+      "departments": [
+        "chemistry",
+        "physics",
+        "mathematics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 8049,
+      "seconds": 44.59,
+      "split": "heldout",
+      "dept_precision": 0.333,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 0.0,
+      "grounded": true,
+      "reanalysis_jaccard": 1.0
+    },
+    {
+      "opp_id": "330296",
+      "title": "Long Term Research in Environmental Biology",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "climatic forcing effects",
+        "community ecology",
+        "ecological-evolutionary feedbacks",
+        "ecosystem nutrient dynamics",
+        "evolutionary population dynamics",
+        "long-term ecological time series"
+      ],
+      "team": [
+        "Carey, Cayelan C.",
+        "Barrett, John E.",
+        "Uyeda, Josef C."
+      ],
+      "team_ids": [
+        "24553952400",
+        "7403498714",
+        "36857145600"
+      ],
+      "departments": [
+        "biological_sciences",
+        "biological_sciences",
+        "biological_sciences"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 7786,
+      "seconds": 46.86,
+      "split": "heldout",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 1.0,
+      "team_gaps": [],
+      "no_evidence_areas": [],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.5
+    },
+    {
+      "opp_id": "356205",
+      "title": "BRAIN Initiative Connectivity across Scales (BRAIN CONNECTS): Speciali",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "brain connectivity atlasing",
+        "connectomic image reconstruction",
+        "mouse connectomics",
+        "neural circuit tracing",
+        "neurodata integration pipelines",
+        "non-human primate neuroanatomy"
+      ],
+      "team": [
+        "Lee, Tae-Ho",
+        "English, Daniel F.",
+        "Smith, Alexander C."
+      ],
+      "team_ids": [
+        "56180258900",
+        "16241408100",
+        "55571608500"
+      ],
+      "departments": [
+        "psychology",
+        "school_of_neuroscience",
+        "economics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 7626,
+      "seconds": 50.89,
+      "split": "heldout",
+      "dept_precision": 0.667,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.5,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "mouse connectomics",
+        "neurodata integration pipelines",
+        "non-human primate neuroanatomy"
+      ],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.325
+    },
+    {
+      "opp_id": "348260",
+      "title": "Human Networks and Data Science (HNDS)",
+      "status": "ok",
+      "profile_source": "llm",
+      "areas": [
+        "behavioral economic theory",
+        "computational social science",
+        "data infrastructure development",
+        "mixed methods research",
+        "social network analysis",
+        "spatio-temporal data analysis"
+      ],
+      "team": [
+        "Gel, Yulia",
+        "Franck, Christopher T.",
+        "Ferreira, Marco A."
+      ],
+      "team_ids": [
+        "15062733300",
+        "37109581400",
+        "15842945900"
+      ],
+      "departments": [
+        "statistics",
+        "statistics",
+        "statistics"
+      ],
+      "explanation": "llm",
+      "first_pass_errors": 0,
+      "final_verified": true,
+      "llm_calls": 2,
+      "tokens": 9462,
+      "seconds": 65.91,
+      "split": "heldout",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "constraints_passed": true,
+      "failed_constraints": [],
+      "area_coverage": 0.667,
+      "team_gaps": [],
+      "no_evidence_areas": [
+        "data infrastructure development",
+        "mixed methods research"
+      ],
+      "baseline_dept_precision": 1.0,
+      "grounded": true,
+      "reanalysis_jaccard": 0.2833333333333333
+    }
+  ],
+  "failure_taxonomy": {
+    "explanation fell back to template": 1,
+    "explanation needed one repair": 1,
+    "verifier caught: support": 1,
+    "majority of members outside expected departments": 1
+  },
+  "usage": {
+    "model_calls": 58,
+    "cache_hits": 0,
+    "prompt_tokens": 69113,
+    "completion_tokens": 110512,
+    "total_tokens": 179625,
+    "total_latency_s": 1088.42,
+    "est_cost_usd": 0.07667,
+    "failures": 2
+  }
+}

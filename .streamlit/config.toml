@@ -1,0 +1,35 @@
+# Virginia Tech brand theme (https://brand.vt.edu/identity/color.html)
+#   Chicago Maroon #861F41 (primary) · Burnt Orange #E87722 (accents only — fails WCAG
+#   as text; VT's web-text orange #C64600 is used for orange text) · Hokie Stone
+#   #75787B · Yardline White #FFFFFF · Skipper Smoke #E5E1E6
+# Fonts: Crimson Text is VT's open-licence brand serif (headings); Inter stands in for
+# the licensed Acherus Grotesque (body). Both fall back to system fonts offline.
+
+[theme]
+base = "light"
+primaryColor = "#861F41"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F2F3"
+textColor = "#1E1A1C"
+linkColor = "#861F41"
+borderColor = "#E5E1E6"
+orangeColor = "#C64600"
+grayColor = "#75787B"
+dataframeHeaderBackgroundColor = "#F6F2F3"
+dataframeHeaderTextColor = "#861F41"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+showSidebarBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Crimson Text:https://fonts.googleapis.com/css2?family=Crimson+Text:wght@600;700&display=swap, serif"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#FBF8F9"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"          # hide the developer "Deploy" toolbar for a cleaner app
+
+[server]
+showEmailPrompt = false          # a first-ever `streamlit run app.py` starts at once, no terminal prompt

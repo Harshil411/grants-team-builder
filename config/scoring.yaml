@@ -1,0 +1,108 @@
+# Team-construction settings. Every number that decides WHO is on a team lives here,
+# in code-readable form, never in a prompt (requirement R10). Changing this file
+# changes the `scoring_version` hash recorded on every team, so results stay auditable.
+
+version: 1
+
+# ---------------------------------------------------------------- publications ----
+publications:
+  # Document types that are not research evidence are dropped at ingestion.
+  drop_document_types: [Editorial, Erratum, Note, Retracted]
+  embed_abstract_chars: 1500     # abstract prefix embedded per publication
+
+# -------------------------------------------------------------------- analysis ----
+analysis:
+  samples: 3        # independent LLM extractions merged by majority vote (self-consistency);
+                    # runs once per solicitation, then the profile is frozen
+
+# ------------------------------------------------------------------- retrieval ----
+retrieval:
+  dense_k: 80          # ChromaDB nearest neighbours per expertise area
+  bm25_k: 80           # BM25 hits per expertise area
+  rrf_k: 60            # Reciprocal Rank Fusion constant (standard value)
+  fused_keep: 100      # fused papers kept per area before grouping by faculty
+
+# --------------------------------------------------------- paper -> faculty score ----
+paper_weight:
+  recency_half_life_years: 6     # a paper's weight halves every 6 years
+  full_credit_authors: 10        # papers with <= 10 authors get full authorship credit
+  # Weight = cosine * recency * authorship, where
+  #   authorship = min(1, log2(1 + full_credit_authors) / log2(1 + n_authors))
+  # A 25-author paper keeps ~74% credit and a 100-author collaboration paper ~52%, so
+  # mega-collaborations cannot swamp topical relevance, while ordinary 5-8 author lab
+  # papers (biology, chemistry) are not penalised relative to 2-author maths papers.
+
+relevance:
+  top_papers_per_area: 3         # soft-OR over a member's best 3 papers per area
+  min_supporting_papers: 2       # "covers an area" needs >= 2 distinct papers ...
+  min_cosine: 0.40               # ... each with raw dense cosine >= tau (calibrated in eval)
+  require_lexical_agreement: true  # ... and dense + BM25 must agree on >= 1 of them,
+  strong_cosine: 0.55              # ... unless a paper's cosine is >= this on its own
+
+# A member's "strength" (holistic productivity/prestige), each part in [0, 1].
+strength:
+  h5_pct_within_band: 0.50       # H5 percentile *within rank band* (reduces seniority bias)
+  top_journal_quartile: 0.25     # author's share of output in top-quartile journals
+  relevant_citation_pct: 0.25    # field-year citation percentile of their relevant papers
+
+# --------------------------------------------------------------- team objective ----
+# Teams are ranked first by how many areas they COVER (hard rule), then by
+# J(T) = coverage * sum_a w_a * max_{f in T} rel(f, a)
+#      + strength * mean_{f in T} strength(f) * overall_rel(f)   (relevance-weighted)
+#      + cohesion * cohesion(T)
+objective:
+  coverage: 1.0
+  strength: 0.35
+  cohesion: 0.15
+
+team:
+  default_min_size: 2            # a team = PI + at least one collaborator
+  default_max_size: 6            # auto size may grow to 6 so every coverable area is covered
+  slider_min: 2
+  slider_max: 8
+  max_co_pis: 2
+  beam_width: 10
+  pool_per_area: 6               # candidate pool: top 6 per area ...
+  pool_overall: 15               # ... plus top 15 overall ...
+  pool_cap: 30                   # ... capped at 30 people
+  min_viable_candidates: 2       # fewer qualified candidates -> "no strong match"
+  max_per_department: 3          # hard rule: at most 3 members from any one department
+  marginal_gain_stop: 0.05       # stop growing the team when the next member adds < 5% to J
+  nsf_lookup_pool: 40            # "NSF experience" requests check only the 40 strongest
+                                 # qualified candidates against NSF Award Search
+
+cohesion:
+  max_authors_per_edge_paper: 25 # only papers with <= 25 authors create collaboration edges
+
+# ------------------------------------------------------------- roles / fairness ----
+# Ranks allowed to serve as PI or co-PI (configurable; most sponsors and VT policy
+# require a faculty appointment). Everyone else may serve as senior personnel.
+pi_eligible_ranks:
+  - Professor
+  - Associate Professor
+  - Assistant Professor
+  - Collegiate Professor
+  - Collegiate Associate Professor
+  - Collegiate Assistant Professor
+  - Research Professor
+  - Research Associate Professor
+  - Research Assistant Professor
+  - Research Scientist
+  - Professor of Practice
+  - Associate Prof of Practice
+  - Administrative Professor
+  - Administrative Associate Prof
+
+# Productivity percentiles are computed within these bands so an early-career
+# researcher is compared with peers, not with 30-year professors (Module 15).
+rank_bands:
+  senior: [Professor, Collegiate Professor, Research Professor, Administrative Professor,
+           Professor of Practice]
+  mid: [Associate Professor, Collegiate Associate Professor, Research Associate Professor,
+        Associate Prof of Practice, Administrative Associate Prof, Research Scientist,
+        Senior Research Associate]
+  early: [Assistant Professor, Collegiate Assistant Professor, Research Assistant Professor,
+          Assistant Prof of Practice, Visiting Assistant Professor, Postdoctoral Associate,
+          Research Associate]
+  instructional: [Instructor, Advanced Instructor, Senior Instructor, Professional Lecturer,
+                  Lecturer, Administrative Lecturer]

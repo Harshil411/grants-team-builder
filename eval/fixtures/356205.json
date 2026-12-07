@@ -1,0 +1,121 @@
+{
+ "id": "356205",
+ "opp": {
+  "id": "356205",
+  "number": "RFA-NS-27-015",
+  "title": "BRAIN Initiative Connectivity across Scales (BRAIN CONNECTS): Specialized Projects for Scalable Technologies (U01 Clinical Trial Not Allowed)",
+  "agency_code": "HHS-NIH11",
+  "agency": "National Institutes of Health",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2026-05-28",
+  "close_date": "2027-10-04",
+  "cfda": [
+   "93.279",
+   "93.242",
+   "93.853",
+   "93.867",
+   "93.286",
+   "93.372",
+   "93.866",
+   "93.865",
+   "93.173",
+   "93.213",
+   "93.273"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/356205"
+ },
+ "detail": {
+  "description": "This funding announcement, issued by the Brain Research through Advancing Innovative Neurotechnologies\u00ae (BRAIN) Initiative, seeks transformative, cutting-edge, and innovative research that embraces new technologies, ideas, and approaches to understand brain circuit function and contributions to behavior. It is a component of the BRAIN Initiative Connectivity Across Scales (BRAIN CONNECTS) Program, which aims to lay the scientific foundation for the next generation of neural circuit-based approaches for preventing and treating devastating brain disorders.This Notice of Funding Opportunity (NOFO) supports Specialized Projects to develop current or emerging technologies to generate comprehensive atlases of brain connectivity, with an emphasis on human, non-human primate (NHP), and mouse. Projects using other species are also permitted, if their use is well justified and the goal is to test and validate approaches that can be generalized across species. Applications may address any aspect(s) of brain connectivity and associated data pipelines, including data collection, reconstruction, analysis, integration, dissemination, and interpretation, to enable faster, more precise, and more cost-effective generation and interpretation of brain-wide wiring diagrams. Funded projects will be integrated into the BRAIN CONNECTS Network consisting of projects funded under this and preceding BRAIN CONNECTS NOFOs, as a coordinated effort aimed at developing the capabilities to generate wiring diagrams that can span entire brains across multiple scales.",
+  "award_ceiling": null,
+  "award_floor": null,
+  "estimated_funding": 10000000,
+  "amount": 10000000,
+  "amount_source": "estimated total program funding",
+  "num_awards": null,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "CA",
+    "label": "Cooperative Agreement"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "HL",
+    "label": "Health"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "05",
+    "label": "Independent school districts"
+   },
+   {
+    "code": "01",
+    "label": "County governments"
+   },
+   {
+    "code": "23",
+    "label": "Small businesses"
+   },
+   {
+    "code": "07",
+    "label": "Native American tribal governments (Federally recognized)"
+   },
+   {
+    "code": "13",
+    "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+   },
+   {
+    "code": "04",
+    "label": "Special district governments"
+   },
+   {
+    "code": "08",
+    "label": "Public housing authorities/Indian housing authorities"
+   },
+   {
+    "code": "00",
+    "label": "State governments"
+   },
+   {
+    "code": "20",
+    "label": "Private institutions of higher education"
+   },
+   {
+    "code": "02",
+    "label": "City or township governments"
+   },
+   {
+    "code": "11",
+    "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+   },
+   {
+    "code": "06",
+    "label": "Public and State controlled institutions of higher education"
+   },
+   {
+    "code": "22",
+    "label": "For profit organizations other than small businesses"
+   },
+   {
+    "code": "25",
+    "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+   },
+   {
+    "code": "12",
+    "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+   }
+  ],
+  "eligibility_desc": "Refer to Section III. Eligibility Information in the NOFO for additional information on eligibility. Foreign Organizations/International Collaborations:Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are not allowed.",
+  "vt_eligible": true,
+  "detail_close_date": "2027-10-04",
+  "close_date_desc": "",
+  "posting_date": "2026-05-28",
+  "archive_date": "2027-12-03",
+  "fiscal_year": null,
+  "agency_link": "",
+  "last_updated": "May 28, 2026 01:52:34 PM EDT"
+ }
+}

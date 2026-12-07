@@ -1,0 +1,37 @@
+{
+  "opp_id": "353936",
+  "profile": {
+    "expertise_areas": [
+      "deep learning theory",
+      "generative model theory",
+      "mathematical foundations of ai",
+      "optimization and generalization",
+      "trustworthy and interpretable ai"
+    ],
+    "keywords": [
+      "ai limitations",
+      "deep learning",
+      "design and analysis principles",
+      "explainability",
+      "federated learning",
+      "foundation models",
+      "generative models",
+      "interpretability",
+      "mathematical foundations",
+      "statistical learning",
+      "theoretical guarantees",
+      "trustworthy ai"
+    ],
+    "summary": "The solicitation funds interdisciplinary research to establish mathematical and theoretical foundations for understanding the capabilities, limitations, and emerging properties of AI systems and to develop principled design and analysis approaches for explainable, reliable, and trustworthy AI.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": [
+      "Collaborations should consist of mathematicians, statisticians, computer scientists, engineers, and social/behavioral scientists."
+    ]
+  },
+  "source": "llm",
+  "text_hash": "7184231593aaad98",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:15:36+00:00"
+}

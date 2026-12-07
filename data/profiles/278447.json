@@ -1,0 +1,36 @@
+{
+  "opp_id": "278447",
+  "profile": {
+    "expertise_areas": [
+      "algorithm design and analysis",
+      "applied computational mathematics",
+      "computational method development",
+      "mathematical modeling",
+      "numerical analysis",
+      "scientific computing"
+    ],
+    "keywords": [
+      "algorithm analysis",
+      "algorithm development",
+      "algorithm implementation",
+      "application problems",
+      "computational mathematics",
+      "computational methods",
+      "conferences and workshops",
+      "efficient algorithms",
+      "interdisciplinary team projects",
+      "mathematical modeling",
+      "rigorous mathematical training",
+      "theoretically justified algorithms"
+    ],
+    "summary": "Supports mathematical research where computation plays a central role, emphasizing the analysis, development, and implementation of theoretically justified and efficient algorithms to model and solve important application problems.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "02272cbe85a17b21",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:05:23+00:00"
+}

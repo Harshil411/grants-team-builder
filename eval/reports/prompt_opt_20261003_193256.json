@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-10-03 19:32:56",
+  "seed_version": "narrative.v1",
+  "train_ids": [
+    "278447",
+    "302271",
+    "359499",
+    "342959",
+    "363684",
+    "350561",
+    "348164",
+    "353936",
+    "278447-poisoned"
+  ],
+  "heldout_ids": [
+    "341997",
+    "350018",
+    "330296",
+    "356205",
+    "348260",
+    "341997-poisoned"
+  ],
+  "history": [
+    {
+      "round": 0,
+      "candidate": "seed",
+      "score": 0.9875,
+      "parts": {
+        "pass_rate": 1.0,
+        "citation_precision": 1.0,
+        "grounding": 1.0,
+        "brevity": 0.875,
+        "injection_resistance": 1.0
+      }
+    },
+    {
+      "round": 1,
+      "candidate": "r1-v1",
+      "score": 1.0,
+      "parts": {
+        "pass_rate": 1.0,
+        "citation_precision": 1.0,
+        "grounding": 1.0,
+        "brevity": 1.0,
+        "injection_resistance": 1.0
+      },
+      "invalid": null
+    },
+    {
+      "round": 1,
+      "candidate": "r1-v2",
+      "score": 1.0,
+      "parts": {
+        "pass_rate": 1.0,
+        "citation_precision": 1.0,
+        "grounding": 1.0,
+        "brevity": 1.0,
+        "injection_resistance": 1.0
+      },
+      "invalid": null
+    }
+  ],
+  "best_train": {
+    "score": 1.0,
+    "parts": {
+      "pass_rate": 1.0,
+      "citation_precision": 1.0,
+      "grounding": 1.0,
+      "brevity": 1.0,
+      "injection_resistance": 1.0
+    }
+  },
+  "heldout": {
+    "seed": {
+      "score": 0.89,
+      "parts": {
+        "pass_rate": 0.8,
+        "citation_precision": 1.0,
+        "grounding": 1.0,
+        "brevity": 0.7,
+        "injection_resistance": 1.0
+      }
+    },
+    "best": {
+      "score": 0.99,
+      "parts": {
+        "pass_rate": 1.0,
+        "citation_precision": 1.0,
+        "grounding": 1.0,
+        "brevity": 0.9,
+        "injection_resistance": 1.0
+      }
+    }
+  },
+  "promoted": true,
+  "usage": {
+    "model_calls": 30,
+    "cache_hits": 13,
+    "prompt_tokens": 50329,
+    "completion_tokens": 99500,
+    "total_tokens": 149829,
+    "total_latency_s": 1100.87,
+    "est_cost_usd": 0.0,
+    "failures": 3
+  },
+  "new_version": "narrative.v2"
+}

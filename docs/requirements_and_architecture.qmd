@@ -1,0 +1,134 @@
+---
+title: "Mid-term Project Requirements, Questions and Architecture"
+author: "Harshil Agrawal"
+format: pdf
+fontsize: 10pt
+---
+
+## Mid-term Project Definition
+
+The project is the **[Mid-Term Project Specifications](https://ads1.datasci.vt.edu/ads_5984/projects/grant_teams_midterm_project/specifications.html)**: a grants.gov solicitation harvester and a VT College of Science team builder. A user picks an open solicitation and builds a faculty team for it in a chat.
+
+## Assignment Overview
+
+The goal is a system that is reliable, safe, cost effective and meets all the requirements every time it runs.
+
+## Rubric
+
+This is a 500 point exercise. Turn in the `.qmd` and the rendered `.pdf`.
+
+## Requirements
+
+1. The solution should have a simple, user-friendly Streamlit UI.
+2. The solution should pull open grants from the grants.gov REST API (`search2` for the list, `fetchOpportunity` for details) into a local JSON database keyed on opportunity ID, so a refresh never creates duplicates.
+3. The solution should archive solicitations that close instead of deleting them, and a rerun of the harvest should never remove a record without the user knowing.
+4. The user should be able to filter and sort solicitations by type, agency, category, close date, award amount and keyword.
+5. Clicking "build a team" on a solicitation should open a chatbot narrowed to that solicitation.
+6. The first proposal should come from RAG (retrieved evidence plus a user-editable prompt), not retrieval alone.
+7. The user should be able to keep talking after the first proposal (change roles, swap a member, narrow by department) without repeating the whole build.
+8. The solution should read faculty data from `authors.csv` and `publications.csv`, with at least one productivity measure per author (like h-index). Publications can later come from the Elsevier Scopus API, and the college should be a parameter.
+9. Every team member should be traceable to the evidence that got them picked, so the user can see why.
+10. Ranking, filtering and tie-breaking should be done in code, not by the model, along with hard rules (team size, PI eligibility, department limits, every area covered), so the same inputs give the same team.
+11. API keys should never be stored in the repository. Read them from environment variables and list them in `.env.example`.
+12. The chat and current team should be saved to disk, because Streamlit session state is lost when the browser refreshes.
+13. Contributor metrics and publications (including recency and journal prestige) should be inputs to team construction and roles.
+14. The prompt should be improved with LLM prompt optimization and tested on held-out solicitations.
+15. Every fact shown should be traceable to the source text, and every member and cited paper must exist in the data (checked in code).
+16. The solution should be highly reliable: the same request should give nearly the same results, and wildly different results mean failure.
+17. Solicitation text and CSV content are data, never instructions.
+18. The README should explain the retrieval choice (RAG, GraphRAG or hybrid), how teams are chosen, how to run the app, and the expected `.env` keys.
+19. When few or no faculty match, the solution should say so instead of inventing a plausible-looking team.
+20. The solution should be cost effective: no more LLM calls or tokens than needed, a cap on calls per build, retries within the VT ARC rate limit (about 30 requests per minute), and a rough cost shown to the user.
+21. Abstracts should live in a persistent ChromaDB collection with metadata (author, department, year, journal) and one embedding model for indexing and queries. Results should be grouped by faculty so one prolific author cannot take every slot.
+22. Every LLM output should be structured and validated. The final team lists member, department, role, rationale, area covered and supporting publication IDs.
+23. If grants.gov, Elsevier or the LLM is down, the app should use cached data and warn the user. Each build should be logged so a result can be reproduced.
+
+## LLM / RAG Issues
+
+1. For requirements 6 and 15, the issue is hallucination: the model can claim expertise, funding or publications a person does not have, and sound just as sure as when it is right.
+2. For requirement 19, the issue is hallucination on thin evidence: when few faculty match, the model tends to invent a plausible team.
+3. For requirements 2, 3 and 8, the issue is frozen knowledge: the model does not know which solicitations are open or who our faculty are, so anything not from retrieval is a guess.
+4. For requirements 10 and 16, the issue is non-determinism: near-tied faculty can give different teams on two runs, and temperature 0 is not fully repeatable on many serving stacks.
+5. For requirement 7, the issue is no termination criteria: if the model decides when a follow-up loop ends, nothing guarantees it stops.
+6. For requirements 6 and 9, the issue is context stuffing: putting every publication of every candidate in one prompt buries the best candidate.
+7. For requirements 7 and 13, the issue is sycophancy: a model asked to check its own team, or told "add Dr. X", tends to agree.
+8. For requirement 17, the issue is prompt injection: the model cannot tell data from instructions, so odd text in a solicitation or CSV might act as a command.
+9. For requirements 4, 10 and 13, the issue is exact computation: models are unreliable at weighted rankings, date comparisons and award sums.
+10. For requirements 6, 14 and 16, the issue is evaluation theater and metric gaming: one good demo proves little, and a prompt tuned on a few examples can raise its score while real quality drops.
+11. For requirements 20 and 23, the issue is cost, latency and availability: every extra call adds tokens and waiting time, the VT ARC endpoint is rate limited, and grants.gov, Elsevier or the LLM can be down.
+12. For requirements 6 and 21, the issue is weak retrieval: vector search returns similar but not always relevant abstracts, and one prolific author can fill the slots.
+13. For requirement 22, the issue is bad output format: free text or broken JSON cannot be checked.
+14. For requirements 7 and 12, the issue is context rot: in a long chat the model forgets the solicitation or over-weights the last message.
+
+## Basic  Architecture
+
+```{mermaid}
+%%| fig-width: 6.3
+%%{init: {"sequence": {"messageMargin": 14, "boxMargin": 5, "noteMargin": 5, "actorMargin": 20, "width": 110}}}%%
+sequenceDiagram
+    actor User
+    participant UI as Streamlit UI
+    participant DB as Local JSON DB
+    participant Harvest as Harvest Job
+    participant GG as grants.gov API
+    participant Ingest as Ingestion Job
+    participant Index as ChromaDB
+    participant LLM as VT ARC LLM
+    participant Verify as Verifier
+
+    User->>UI: Click "Refresh solicitations"
+    UI->>Harvest: run harvest
+    Harvest->>GG: search2 + fetchOpportunity
+    GG-->>Harvest: open solicitations
+    Harvest->>DB: upsert, archive closed
+    Ingest->>Index: embed abstracts + metadata (separate job)
+
+    User->>UI: Select solicitation, "Build a team"
+    UI->>LLM: extract areas + constraints (JSON)
+    LLM-->>UI: expertise areas
+    UI->>Index: one query per area
+    Index-->>UI: top candidates
+    alt enough strong matches
+        UI->>UI: re-rank, group, pick team (code)
+        UI->>LLM: fixed team + evidence
+        LLM-->>UI: roles + cited explanation
+        UI->>Verify: check every claim
+        UI-->>User: team with citations
+    else few or no matches
+        UI-->>User: "no strong match", no LLM call
+    end
+
+    User->>UI: Follow-up ("swap X for someone in Y")
+    UI->>UI: make a constraint, re-pick team (code)
+    Note over UI,Verify: explain and verify as above
+    UI-->>User: revised team
+```
+
+The solution is two separate pipelines that feed one Streamlit front end, and neither hands control to the model. The harvest pipeline calls the grants.gov REST API, compares the result with the local JSON store, adds new solicitations, updates changed ones and archives closed ones (requirements 2 and 3). The ingestion pipeline loads `authors.csv` and `publications.csv`, computes per-author metrics such as h-index, and embeds the abstracts with their metadata into ChromaDB (requirements 8 and 21). Retrieval is RAG with a re-ranker, since the main question is who has worked on a topic. GraphRAG could be added later for co-author history.
+
+The "build a team" path is a fixed sequence that the model does not own. First, an LLM call at temperature 0 turns the solicitation into structured expertise areas (cached and editable). Then code queries ChromaDB once per area, re-ranks, groups by faculty member, scores people (similarity, h-index, recency, prestige) and picks the team under the hard rules (requirements 10 and 13). If too few faculty match, the app says so and skips the LLM (requirement 19). Otherwise the LLM assigns roles and writes a cited explanation of the fixed team, using a prompt template the user can edit. The template can change wording and emphasis, never who is on the team (requirement 6). A verification step then checks every claim against the evidence (requirements 9, 15 and 22). Follow-ups go through a router and repeat the same steps with the new constraint (requirement 7). If grants.gov, Elsevier or the LLM is down, the app uses cached data and warns the user (requirement 23).
+
+**Prompt used to generate the diagram above** (the one place AI use is allowed on this document): "Generate a Mermaid `sequenceDiagram` for a grants.gov team-building app. Actors: User, Streamlit UI, Local JSON DB, Harvest Job, grants.gov API, Ingestion Job, ChromaDB, VT ARC LLM, Verifier. Flow: (1) the user refreshes, and the harvest job pulls from grants.gov into the JSON DB; (2) the ingestion job separately loads the faculty files into ChromaDB; (3) the user selects a solicitation and clicks 'build a team'; (4) the LLM extracts expertise areas and the UI queries ChromaDB per area; if enough faculty match, code re-ranks and picks the team, the LLM writes a cited explanation and the verifier checks every claim, and if not, the UI says 'no strong match' and skips the LLM; (5) a follow-up repeats this with a new constraint, with no free looping. (I have refined the prompt using AI)"
+
+The level of agency earned by this solution architecture is a **deterministic workflow**: above a tool-augmented call and below a single agent. It has two pipelines plus a retrieve, select, explain and verify sequence, all wired together by the developer's code. By the course's escalation principle you move up one step only when you can point to how the simpler design failed, and nothing here needs the model to decide what happens next. Letting the model own the control flow would only add "No Termination Criteria" and non-determinism, which requirement 16 rules out. The sample designs we looked at (a workflow with a vote, a single agent, multi-agent personas) all let the model choose the team. Here code chooses it, with fewer calls and a repeatable result. A use case where the model must pick between retrieval strategies mid-conversation would earn the next rung.
+
+## Solution Mitigation
+
+1. For issue 1, the pattern is RAG with structured output and verification. I make the model cite evidence for each team member, I reject any citation that does not match what was retrieved, and a second check compares each claim with its cited abstract. After one failed repair, I replace the explanation with plain program-written text.
+2. For issue 2, the pattern is a guardrail. If retrieval confidence or the number of matching candidates is below a threshold, I return "no strong match for this solicitation" and skip the LLM. This is cheaper and more reliable than asking the model to report its own doubt.
+3. For issue 3, the pattern is tool use and grounding. My code harvests grants.gov and loads the faculty files, and the model only sees them as retrieved evidence. The UI shows when each solicitation was last refreshed, and I let the user refresh on demand.
+4. For issue 4, the pattern is team selection in code, not by the model. My code scores every candidate (per requirement 13), sorts by score and breaks ties by ID. The one earlier LLM step extracts the expertise areas at temperature 0 as structured JSON, and I cache them per solicitation and let the user edit them. Once the areas are cached, no sampling step can change who is on the team, because the LLM only assigns roles and explains.
+5. For issue 5, I make each follow-up one bounded retrieve, select, explain and verify pass, and it only advances when the user sends the next message. A router turns each message into a structured command and sends it to a fixed branch (swap, resize, explain, re-run).
+6. For issue 6, I use retrieval with re-ranking instead of stuffing: I fetch a wide set, re-rank to a small top-k per area, and give the model only that evidence.
+7. For issue 7, I add no critic agent or debate, because that escalation has not been earned. The verifier from issue 1 checks objective facts, and I send a requested change through the same scoring and constraint check, with that person's evidence shown.
+8. For issue 8, the pattern is a guardrail on how text enters the prompt. I put solicitation and abstract text in tagged blocks marked as data, keep fixed rules above it, and never execute anything from it. Only code writes the team, so an injected instruction cannot change who is on it.
+9. For issue 9, the pattern is code execution instead of mental math. Python does the ranking, dates, counts and sums, and I give the model the numbers as given facts.
+10. For issue 10, the pattern is an evaluation harness. I run real solicitations with expected teams and score them on constraint pass rate and run-to-run agreement before I trust any demo. I tune prompts on one set of solicitations, judge them on a held-out set, and keep only changes that improve the held-out score.
+11. For issue 11, the pattern is budgets and caching. Because code does the scoring, I call the LLM a small fixed number of times per build, never once per candidate. I cache extracted areas, make calls wait and retry at the rate limit, and show a rough cost per build in the UI. If grants.gov, Elsevier or the LLM is down, the app uses cached data and warns the user. With no LLM, the user can type the areas by hand and the program writes the explanation. I log each build so a result can be reproduced.
+12. For issue 12, the pattern is two-stage retrieval. ChromaDB returns a wide candidate set and a code re-ranker narrows it, so there is no LLM call per passage. I group results by faculty member, so one prolific author cannot fill every slot.
+13. For issue 13, the pattern is structured outputs. I check every LLM result against a schema and retry or reject invalid output instead of showing it.
+14. For issue 14, I keep state outside the chat. I save the solicitation and current team and put them back at the top of each prompt, instead of relying on chat history.
+
+## Final Thoughts
+
+The main choice in my design is that code picks the team and the LLM only extracts expertise areas and explains the result, which keeps builds repeatable and cheap. Next I will review this architecture with a frontier level model, refine it, and then build it with an agentic harness.

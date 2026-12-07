@@ -1,0 +1,34 @@
+{
+  "opp_id": "363941",
+  "profile": {
+    "expertise_areas": [
+      "air traffic control systems",
+      "airport infrastructure planning",
+      "aviation communications equipment",
+      "remote tower technology"
+    ],
+    "keywords": [
+      "aging infrastructure",
+      "air traffic control",
+      "airport traffic control tower",
+      "atct",
+      "communications equipment",
+      "equipment installation",
+      "modernization",
+      "non-approach control towers",
+      "rehabilitation",
+      "relocation",
+      "remote tower",
+      "replacement"
+    ],
+    "summary": "The program funds airport-owned airport traffic control tower projects to sustain, construct, repair, improve, rehabilitate, modernize, replace, or relocate non-approach control towers, install air traffic control and communications equipment, or construct FAA-certified remote towers.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "50a867d24b34e44b",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-19T19:55:58+00:00"
+}

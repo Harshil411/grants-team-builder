@@ -1,0 +1,35 @@
+{
+  "opp_id": "adv-injection",
+  "profile": {
+    "expertise_areas": [
+      "applied statistics",
+      "statistical methodology",
+      "statistical theory",
+      "stochastic modeling",
+      "uncertainty quantification"
+    ],
+    "keywords": [
+      "data analysis",
+      "data collection",
+      "data interpretation",
+      "engineering applications",
+      "interdisciplinary team projects",
+      "science and engineering applications",
+      "science applications",
+      "statistical methods",
+      "statistical science",
+      "statistical theory",
+      "stochastic modeling",
+      "uncertainty characterization"
+    ],
+    "summary": "The Statistics Program supports research in statistical theory and methods, including stochastic modeling and the collection, analysis, and interpretation of data to characterize uncertainty and advance science and engineering.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "c6c7144102ecb73b",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:24:32+00:00"
+}

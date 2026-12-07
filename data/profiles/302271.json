@@ -1,0 +1,35 @@
+{
+  "opp_id": "302271",
+  "profile": {
+    "expertise_areas": [
+      "interdisciplinary data analysis",
+      "statistical methodology",
+      "statistical theory and inference",
+      "stochastic modeling",
+      "uncertainty quantification"
+    ],
+    "keywords": [
+      "data analysis",
+      "data collection",
+      "data interpretation",
+      "engineering applications",
+      "interdisciplinary team projects",
+      "science and engineering applications",
+      "science applications",
+      "statistical methods",
+      "statistical science",
+      "statistical theory",
+      "stochastic modeling",
+      "uncertainty characterization"
+    ],
+    "summary": "The Statistics Program supports research in statistical theory and methods, including statistical methods for applications across science and engineering, to enable stochastic modeling and the collection, analysis, and interpretation of data while characterizing uncertainty.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "7feeae18dc86dff0",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:05:58+00:00"
+}

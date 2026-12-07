@@ -1,0 +1,55 @@
+{
+ "id": "342959",
+ "opp": {
+  "id": "342959",
+  "number": "22-624",
+  "title": "Astronomy and Astrophysics Research Grants",
+  "agency_code": "NSF",
+  "agency": "U.S. National Science Foundation",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2022-08-04",
+  "close_date": "2026-11-16",
+  "cfda": [
+   "47.049"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/342959"
+ },
+ "detail": {
+  "description": "The Astronomy and Astrophysics Research Grants (AAG) Program is an inclusive and flexible funding opportunity to support research in the astronomical sciences. The Program provides individual investigator and collaborative research grants for observational, theoretical, laboratory, and archival data studies in astronomy and astrophysics. The Program also considers proposals for projects and tools that enable or enhance astronomical research. Proposals may span multiple disciplines and/or areas of study and may utilize multiple techniques.",
+  "award_ceiling": null,
+  "award_floor": null,
+  "estimated_funding": 50000000,
+  "amount": 50000000,
+  "amount_source": "estimated total program funding",
+  "num_awards": null,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "G",
+    "label": "Grant"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "ST",
+    "label": "Science and Technology and other Research and Development"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "99",
+    "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+   }
+  ],
+  "eligibility_desc": "",
+  "vt_eligible": true,
+  "detail_close_date": "2026-11-16",
+  "close_date_desc": "",
+  "posting_date": "2022-08-04",
+  "archive_date": "2026-12-16",
+  "fiscal_year": null,
+  "agency_link": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf22624",
+  "last_updated": "Dec 12, 2025 11:00:23 PM EST"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "348260",
+ "opp": {
+  "id": "348260",
+  "number": "23-568",
+  "title": "Human Networks and Data Science (HNDS)",
+  "agency_code": "NSF",
+  "agency": "U.S. National Science Foundation",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2023-05-20",
+  "close_date": "2027-01-14",
+  "cfda": [
+   "47.075"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/348260"
+ },
+ "detail": {
+  "description": "The Human Networks and Data Science program (HNDS) supports research that enhances understanding of human behavior by leveraging data and network science research across a broad range of topics. HNDS research will identify ways in which dynamic, distributed, or heterogeneous data can provide novel answers to fundamental questions about individual or group behavior. HNDS is especially interested in proposals that provide data-rich insights about human networks to support improved health, prosperity, and security. HNDS has two tracks: (1) Human Networks and Data Science \u2013 Infrastructure (HNDS-I). Infrastructure proposals will address the development of data resources and relevant analytic techniques that support fundamental Social, Behavioral and Economic (SBE) research. Successful infrastructure proposals will construct, within the financial resources provided by the award, databases or relevant analytic techniques and produce a finished product that will enable previously impossible data-intensive research in the social sciences. The databases or techniques should have significant impacts, either across multiple fields or within broad disciplinary areas, by making possible new types of data-intensive research in the SBE sciences. (2) Human Networks and Data Science \u2013 Core Research (HNDS-R). Core research proposals will advance theory in a core SBE discipline by the application of data and network science methods. This includes the leveraging of large data sets with diverse spatio-temporal scales of measurement and linked qualitative and quantitative approaches, as well as multi-scale, multi-level network data and techniques of network analysis. Supported projects are expected to yield results that will enhance, expand, and transform theory and methods, and that generate novel understandings of human behavior \u2013 particularly understandings that can lead to significant societal benefits or opportunities. HNDS-R encourages core research proposals that make innovative use of NSF-supported data networks, databases, centers and other forms of scientific infrastructure including those developed by HNDS-I (formerly RIDIR) projects .",
+  "award_ceiling": 1200000,
+  "award_floor": 10000,
+  "estimated_funding": 8000000,
+  "amount": 1200000,
+  "amount_source": "award ceiling",
+  "num_awards": 25,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "G",
+    "label": "Grant"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "ST",
+    "label": "Science and Technology and other Research and Development"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "99",
+    "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+   }
+  ],
+  "eligibility_desc": "",
+  "vt_eligible": true,
+  "detail_close_date": "2027-01-14",
+  "close_date_desc": "Deadline for direct submissions to Human Networks and Data Science - Core Research (HNDS-R) by permission only. Submissions with HNDS-R as secondary do not require permission and should follow the primary program's submission dates.",
+  "posting_date": "2023-05-20",
+  "archive_date": "2027-09-04",
+  "fiscal_year": null,
+  "agency_link": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf23568",
+  "last_updated": "Oct 01, 2026 02:28:46 PM EDT"
+ }
+}

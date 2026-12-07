@@ -1,0 +1,55 @@
+{
+ "id": "363684",
+ "opp": {
+  "id": "363684",
+  "number": "26-516",
+  "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+  "agency_code": "NSF",
+  "agency": "U.S. National Science Foundation",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2026-08-21",
+  "close_date": "2076-08-31",
+  "cfda": [
+   "47.050"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/363684"
+ },
+ "detail": {
+  "description": "The NSF Geosciences Research solicitation supports foundational research projects that advance the frontiers of knowledge across all areas of the geosciences. This solicitation calls for proposals in three programs: Atmospheric and Geospace Sciences (AGS) Program ; Earth Sciences (EAR) Program ; and Ocean Sciences (OCE) Program . These programs support projects that expand the frontiers of knowledge in science and technology. The programs encourage projects that advance research on Earth\u2019s atmosphere and the near-Earth space environment; solid Earth sciences and Earth surface processes; and all fields of ocean science. Projects may focus on foundational research in a specific domain or cover multiple disciplines. NSF is particularly interested in intellectually ambitious and potentially transformative foundational research. Proposals need not promise a near-term product, deployment, or commercial outcome, nor need they address later-stage development to be competitive.",
+  "award_ceiling": null,
+  "award_floor": null,
+  "estimated_funding": 110000000,
+  "amount": 110000000,
+  "amount_source": "estimated total program funding",
+  "num_awards": 350,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "G",
+    "label": "Grant"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "ST",
+    "label": "Science and Technology and other Research and Development"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "99",
+    "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+   }
+  ],
+  "eligibility_desc": "",
+  "vt_eligible": true,
+  "detail_close_date": "2076-08-31",
+  "close_date_desc": "Proposals accepted anytime",
+  "posting_date": "2026-08-21",
+  "archive_date": null,
+  "fiscal_year": null,
+  "agency_link": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26516",
+  "last_updated": "Aug 31, 2026 03:56:45 PM EDT"
+ }
+}

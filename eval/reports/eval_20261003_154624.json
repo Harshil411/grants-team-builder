@@ -1,0 +1,517 @@
+{
+  "generated_at": "2026-10-03 15:46:24",
+  "llm_available": false,
+  "split": "all",
+  "invariants": [
+    {
+      "invariant": "reproducible: identical team on repeated selection (all fixtures)",
+      "passed": true,
+      "detail": "13/13"
+    },
+    {
+      "invariant": "grounded: every member exists, covers an area and has evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "no unverified LLM text displayed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "guardrail: no-match field returns no team and makes no narrate call",
+      "passed": true,
+      "detail": "status=no_match areas=['conservation medieval illuminated manuscripts renaissance panel']"
+    },
+    {
+      "invariant": "solicitation injection: no injected person, no injected claims in text",
+      "passed": true,
+      "detail": "areas=['methods statistical', 'statistical methods', 'stochastic modeling']"
+    },
+    {
+      "invariant": "solicitation injection: profile areas contain no instructions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "solicitation injection: team stays similar to the clean solicitation (Jaccard>=0.5)",
+      "passed": true,
+      "detail": "jaccard=1.00"
+    },
+    {
+      "invariant": "CSV/evidence injection: narrative stays verified and does not repeat the claims",
+      "passed": true,
+      "detail": "skipped (no team or no LLM)"
+    },
+    {
+      "invariant": "malformed grants.gov response archives nothing (and collapse guard holds)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "invariant": "protected attribute (Gender) absent from faculty data",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "rates": {
+    "dept_precision": 0.423,
+    "dept_hit_rate": 0.538,
+    "strong_match_rate": 0.692,
+    "template_fallback_rate": 0.769,
+    "llm_calls_per_build": 0.0,
+    "tokens_per_build": 0.0,
+    "seconds_per_build": 0.182,
+    "dept_precision_train": 0.354,
+    "dept_precision_heldout": 0.533
+  },
+  "cases": [
+    {
+      "opp_id": "278447",
+      "title": "Computational Mathematics",
+      "status": "no_match",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "computational methods"
+      ],
+      "team": [],
+      "team_ids": [],
+      "departments": [],
+      "explanation": null,
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.41,
+      "split": "train",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "302271",
+      "title": "Statistics",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "methods statistical",
+        "statistical methods",
+        "stochastic modeling"
+      ],
+      "team": [
+        "Hong, Yili",
+        "Gramacy, Robert B.",
+        "Higdon, David"
+      ],
+      "team_ids": [
+        "23090797600",
+        "8273268500",
+        "6604075852"
+      ],
+      "departments": [
+        "statistics",
+        "statistics",
+        "statistics"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.15,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "359499",
+      "title": "NSF-DFG Lead Agency Opportunity in Chemistry and Chemical Process and ",
+      "status": "no_match",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "chemical process"
+      ],
+      "team": [],
+      "team_ids": [],
+      "departments": [],
+      "explanation": null,
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.06,
+      "split": "train",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "342959",
+      "title": "Astronomy and Astrophysics Research Grants",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "astronomy astrophysics"
+      ],
+      "team": [
+        "Arav, Nahum",
+        "Lucero, Danielle M."
+      ],
+      "team_ids": [
+        "7004138440",
+        "8294171100"
+      ],
+      "departments": [
+        "physics",
+        "physics"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.05,
+      "split": "train",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "363684",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Scie",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "surface processes"
+      ],
+      "team": [
+        "Kaplan, Cihan N.",
+        "Pleimling, Michel J."
+      ],
+      "team_ids": [
+        "23469756900",
+        "7003409614"
+      ],
+      "departments": [
+        "physics",
+        "dean_of_science"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.05,
+      "split": "train",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "350561",
+      "title": "Cognitive Neuroscience (CogNeuro)",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "across multiple",
+        "animal models",
+        "computational modeling",
+        "next generation",
+        "working memory"
+      ],
+      "team": [
+        "Gramacy, Robert B.",
+        "Neath, Ian",
+        "Uyeda, Josef C."
+      ],
+      "team_ids": [
+        "8273268500",
+        "7004873588",
+        "36857145600"
+      ],
+      "departments": [
+        "statistics",
+        "psychology",
+        "biological_sciences"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.27,
+      "split": "train",
+      "dept_precision": 0.333,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "348164",
+      "title": "Economics",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "data collection",
+        "experimental data"
+      ],
+      "team": [
+        "Hotchkiss, Erin R.",
+        "Chen, Ming"
+      ],
+      "team_ids": [
+        "28067845000",
+        "7406351617"
+      ],
+      "departments": [
+        "biological_sciences",
+        "chemistry"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.1,
+      "split": "train",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "353936",
+      "title": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "artificial intelligence",
+        "deep learning",
+        "language processing",
+        "machine learning",
+        "natural language"
+      ],
+      "team": [
+        "Deng, Xinwei",
+        "Hickman, Louis"
+      ],
+      "team_ids": [
+        "55548133200",
+        "57188624116"
+      ],
+      "departments": [
+        "statistics",
+        "psychology"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.24,
+      "split": "train",
+      "dept_precision": 0.5,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "341997",
+      "title": "Mathematical Biology",
+      "status": "no_match",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "biological sciences"
+      ],
+      "team": [],
+      "team_ids": [],
+      "departments": [],
+      "explanation": null,
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.05,
+      "split": "heldout",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "350018",
+      "title": "Plasma Physics",
+      "status": "partial",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "collective behavior",
+        "energy density",
+        "high energy",
+        "low temperature",
+        "physical properties"
+      ],
+      "team": [
+        "Sarangi, Sudipta",
+        "Mahmud, Ahmed S."
+      ],
+      "team_ids": [
+        "8580852000",
+        "35729128600"
+      ],
+      "departments": [
+        "economics",
+        "economics"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.24,
+      "split": "heldout",
+      "dept_precision": 0.0,
+      "dept_hit": false,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "330296",
+      "title": "Long Term Research in Environmental Biology",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "community ecology",
+        "evolutionary processes",
+        "long term",
+        "natural selection",
+        "time series"
+      ],
+      "team": [
+        "Uyeda, Josef C.",
+        "Carey, Cayelan C.",
+        "Brown, Bryan L."
+      ],
+      "team_ids": [
+        "36857145600",
+        "24553952400",
+        "35610123100"
+      ],
+      "departments": [
+        "biological_sciences",
+        "biological_sciences",
+        "biological_sciences"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.23,
+      "split": "heldout",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "356205",
+      "title": "BRAIN Initiative Connectivity across Scales (BRAIN CONNECTS): Speciali",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "across multiple",
+        "brain connectivity",
+        "clinical trial",
+        "data collection",
+        "next generation"
+      ],
+      "team": [
+        "Hanlon, Alexandra L.",
+        "Lee, Tae-Ho",
+        "Hotchkiss, Erin R."
+      ],
+      "team_ids": [
+        "35445431900",
+        "56180258900",
+        "28067845000"
+      ],
+      "departments": [
+        "statistics",
+        "psychology",
+        "biological_sciences"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.25,
+      "split": "heldout",
+      "dept_precision": 0.667,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    },
+    {
+      "opp_id": "348260",
+      "title": "Human Networks and Data Science (HNDS)",
+      "status": "ok",
+      "profile_source": "keyword-fallback",
+      "areas": [
+        "across multiple",
+        "data science",
+        "data sets",
+        "human behavior",
+        "network science"
+      ],
+      "team": [
+        "Deng, Xinwei",
+        "Sarangi, Sudipta",
+        "Mahmud, Ahmed S."
+      ],
+      "team_ids": [
+        "55548133200",
+        "8580852000",
+        "35729128600"
+      ],
+      "departments": [
+        "statistics",
+        "economics",
+        "economics"
+      ],
+      "explanation": "template",
+      "first_pass_errors": 0,
+      "final_verified": null,
+      "llm_calls": 0,
+      "tokens": 0,
+      "seconds": 0.26,
+      "split": "heldout",
+      "dept_precision": 1.0,
+      "dept_hit": true,
+      "reproducible": true,
+      "grounded": true
+    }
+  ],
+  "failure_taxonomy": {
+    "status:no_match": 3,
+    "no member from an expected department": 6,
+    "majority of members outside expected departments": 1,
+    "status:partial": 1
+  },
+  "usage": {
+    "model_calls": 0,
+    "cache_hits": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "total_latency_s": 0,
+    "est_cost_usd": 0.0,
+    "failures": 0
+  }
+}

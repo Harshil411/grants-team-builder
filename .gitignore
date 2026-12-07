@@ -1,0 +1,27 @@
+# Secrets — never commit
+.env
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Locally built / per-user state (rebuilt by scripts or created at runtime)
+data/index/
+data/cache/
+data/sessions/
+data/traces/
+data/approved_teams.jsonl
+data/raw/*.csv
+data/raw/*.zip
+data/raw/__MACOSX/
+
+# Rendered submission artifacts
+*.zip
+dist/
+
+# Editor settings (local only)
+.vscode/

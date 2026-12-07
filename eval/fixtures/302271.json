@@ -1,0 +1,55 @@
+{
+ "id": "302271",
+ "opp": {
+  "id": "302271",
+  "number": "PD-18-1269",
+  "title": "Statistics",
+  "agency_code": "NSF",
+  "agency": "U.S. National Science Foundation",
+  "opp_status": "posted",
+  "doc_type": "synopsis",
+  "open_date": "2018-03-29",
+  "close_date": "2026-12-15",
+  "cfda": [
+   "47.049"
+  ],
+  "url": "https://www.grants.gov/search-results-detail/302271"
+ },
+ "detail": {
+  "description": "The Statistics Program supports research in statistical theory and methods, including research in statistical methods for applications to any domain of science and engineering. The theory forms the base for statistical science. The methods are used for stochastic modeling, and the collection, analysis and interpretation of data. The methods characterize uncertainty in the data and facilitate advancement in science and engineering. The Program encourages proposals ranging from single-investigator projects to interdisciplinary team projects.",
+  "award_ceiling": null,
+  "award_floor": null,
+  "estimated_funding": null,
+  "amount": null,
+  "amount_source": null,
+  "num_awards": null,
+  "cost_sharing": false,
+  "funding_instruments": [
+   {
+    "code": "G",
+    "label": "Grant"
+   }
+  ],
+  "funding_categories": [
+   {
+    "code": "ST",
+    "label": "Science and Technology and other Research and Development"
+   }
+  ],
+  "applicant_types": [
+   {
+    "code": "99",
+    "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+   }
+  ],
+  "eligibility_desc": "",
+  "vt_eligible": true,
+  "detail_close_date": "2026-12-15",
+  "close_date_desc": "",
+  "posting_date": "2018-03-29",
+  "archive_date": "2029-01-14",
+  "fiscal_year": null,
+  "agency_link": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5556",
+  "last_updated": "Dec 23, 2025 11:00:07 PM EST"
+ }
+}

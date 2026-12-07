@@ -1,0 +1,35 @@
+{
+  "opp_id": "348260",
+  "profile": {
+    "expertise_areas": [
+      "computational social science",
+      "data infrastructure development",
+      "large-scale data analytics",
+      "network science",
+      "social behavioral data science"
+    ],
+    "keywords": [
+      "data science",
+      "data-intensive research",
+      "distributed data",
+      "dynamic data",
+      "heterogeneous data",
+      "human networks",
+      "linked qualitative quantitative approaches",
+      "multi-level network data",
+      "multi-scale network data",
+      "network analysis",
+      "social behavioral economic research",
+      "spatio-temporal scales"
+    ],
+    "summary": "The HNDS program funds research that uses data and network science to understand human behavior, including infrastructure for data resources and analytic techniques and core research advancing theory in social, behavioral, and economic disciplines.",
+    "min_team_size": null,
+    "max_team_size": null,
+    "constraints": []
+  },
+  "source": "llm",
+  "text_hash": "bba9647671db7098",
+  "prompt_version": "analyze.v2+consensus-3",
+  "model": "DeepSeek-V4.1-Flash",
+  "created_at": "2026-10-05T20:23:15+00:00"
+}
